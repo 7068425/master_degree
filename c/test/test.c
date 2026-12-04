@@ -9,3 +9,8 @@ int main ()
     printf("%d\n",c);
     return 0;
 }
+
+//sk-aeaceffab02843b682e0f0c53b6edb4a
+//https://api.deepseek.com
+//deepseek-flash
+//deepseek-v4-pro

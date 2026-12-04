@@ -1,0 +1,40 @@
+# ====== 操作系统与编辑器缓存 ======
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ====== MATLAB 临时文件 ======
+*.asv
+*.m~
+*.slxc
+*.slx.r*
+*.autosave
+
+# ====== Verilog / 仿真工具中间文件 ======
+# 忽略 ModelSim / Vivado 生成的 work 文件夹
+work/
+*.vcd
+*.wlf
+*.db
+*.dbs
+*.dat
+*.vstf
+*.wdb
+*.jou
+*.log
+
+# ====== C/C++ 编译与 VS 缓存 ======
+.vs/
+Debug/
+Release/
+x64/
+*.obj
+*.exe
+*.pdb
+*.ipch
+
+# ====== Python 虚拟环境 (如果有) ======
+venv/
+__pycache__/
+*.pyc

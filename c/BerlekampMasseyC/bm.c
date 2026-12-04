@@ -1,6 +1,7 @@
 #include "bm.h"
 
 /* Initializes the BMResult structure */
+//它把 BMResult 初始化为安全状态：指针置空，阶数置零。即使后续内存分配失败，调用者也不会看到一个包含野指针的结果对象。
 static void bm_result_init(BMResult *result) {
 	if (result) {
 		result->coefficients = NULL;
@@ -34,6 +35,12 @@ int berlekamp_massey(const int *sequence, size_t length, BMResult *result) {
 		return -1; // Memory allocation error
 	}
 
+/*C:当前递推多项式系数数组;
+  B:上一次有效更新时的旧 C;
+  L:当前找到的最短递推长度;
+  m:上一次出现非零 discrepancy 的位置;
+  b:上一次非零 discrepancy 的值;
+  C[0] = 1、B[0] = 1:递推多项式的常数项初始化为 1。*/
 	C[0] = 1;
 	B[0] = 1;
 	size_t L = 0;
