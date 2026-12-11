@@ -36,5 +36,7 @@ x64/
 
 # ====== Python 虚拟环境 (如果有) ======
 venv/
+.venv/
 __pycache__/
 *.pyc
+.idea/
